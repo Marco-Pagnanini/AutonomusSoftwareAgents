@@ -1,0 +1,122 @@
+.stat-kpi {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 18px 20px;
+  gap: 12px;
+  min-width: 0;
+}
+.stat-kpi > div {
+  display: grid;
+  min-width: 0;
+  gap: 8px;
+}
+.stat-kpi p,
+.stat-kpi h2 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.stat-kpi > span {
+  display: flex;
+  height: 42px;
+  gap: 4px;
+  align-items: flex-end;
+}
+.stat-kpi i {
+  width: 6px;
+  border-radius: 4px;
+  background: var(--cb-c2);
+}
+.stat-kpi i:last-child {
+  background: var(--cb-primary);
+}
+.stat-gauge {
+  display: block;
+  width: 100%;
+  max-width: 290px;
+  margin: 14px auto 18px;
+}
+.stat-empty {
+  display: flex;
+  min-height: 180px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+.stat-ring {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  flex: 1;
+}
+.stat-ring > div:last-child {
+  flex: 1;
+  min-width: 135px;
+}
+.stat-ring p {
+  margin-block: 8px;
+}
+.stat-title {
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.stat-match {
+  color: inherit;
+  background: transparent;
+  width: 100%;
+  padding: 14px 0;
+  border: 0;
+  border-bottom: 1px solid var(--cb-line);
+  justify-content: space-between;
+}
+.stat-match:hover {
+  color: var(--cb-primary);
+}
+.stat-report {
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.stat-report > div {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+.stat-detail {
+  gap: 12px;
+}
+.stat-detail input {
+  font: inherit;
+  background: var(--cb-surface);
+  border: 1px solid var(--cb-line);
+  padding: 10px 12px;
+  border-radius: 12px;
+  max-width: 100%;
+  color: inherit;
+}
+.stat-boards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(215px, 100%), 1fr));
+  gap: 16px;
+}
+.stat-board {
+  padding: 16px;
+  border-radius: 16px;
+  background: var(--cb-glass-2);
+  min-width: 0;
+}
+.stat-board .board {
+  height: 170px;
+  width: 100%;
+}
+.stat-board:hover {
+  background: var(--cb-glass-3);
+}
+.dash-help {
+  margin-top: 14px;
+}

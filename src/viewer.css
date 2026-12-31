@@ -1,0 +1,131 @@
+.match-view {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 330px);
+  gap: 16px;
+  align-items: start;
+}
+.match-view .pad {
+  padding: 16px;
+  gap: 14px;
+}
+.match-view .board {
+  max-height: 56vh;
+}
+.match-view .row.between {
+  justify-content: space-between;
+}
+.match-score {
+  font-size: 19px;
+  gap: 7px;
+}
+.match-score b {
+  font-weight: 700;
+}
+.match-score:nth-child(2) {
+  flex-direction: row-reverse;
+}
+.match-score span {
+  color: var(--cb-muted);
+  overflow-wrap: anywhere;
+}
+.match-meta {
+  display: grid;
+  gap: 8px;
+  border-top: 1px solid var(--cb-line);
+  padding-top: 12px;
+}
+.match-meta p {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.match-view .cb-btn.play {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+}
+.match-view .time {
+  margin-left: auto;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.match-chart {
+  display: block;
+  width: 100%;
+  height: 56px;
+}
+.match-scene {
+  position: relative;
+  aspect-ratio: 1.4;
+  overflow: hidden;
+}
+.match-scene canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.match-graph {
+  overflow: auto;
+}
+.match-graph .leaf {
+  min-width: 0;
+  max-width: 156px;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.match-graph .core {
+  left: 42.5%;
+  top: 52%;
+  width: 96px;
+  height: 96px;
+}
+.match-graph .hub {
+  top: 52%;
+}
+.match-graph .want span {
+  max-width: 160px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.match-graph .want i {
+  box-shadow: inset 0 0 0 1px var(--cb-line-2);
+  border-radius: 50%;
+  background: var(--cb-float);
+}
+.match-graph .want.chosen i {
+  background: var(--cb-pill);
+  color: var(--cb-on-pill);
+}
+.match-step {
+  background: var(--cb-pill);
+  color: var(--cb-on-pill);
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: inline-grid;
+  place-items: center;
+}
+
+.match-wheel {
+  position: relative;
+}
+.match-wheel .core {
+  left: 50%;
+  top: 50%;
+  width: 12%;
+  aspect-ratio: 1;
+}
+.match-wheel svg [role='button'] {
+  cursor: pointer;
+}
+.match-view .seg {
+  overflow-x: auto;
+}
+.match-view .seg button {
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+@media (max-width: 900px) {
+  .match-view {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
